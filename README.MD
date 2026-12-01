@@ -7,7 +7,7 @@ Runs natively on **macOS**, **Windows**, and **Linux** using nothing more than P
 ---
 
 ### Release History (The Honest Version)
-- **v1.0 – v3.0**: Scrapped before ever seeing GitHub. Mostly because I kept forgetting to upload them, and partly because they deserved to stay buried on a local drive.
+- **v2 – v3.0**: Scrapped before ever seeing GitHub. Mostly because I kept forgetting to upload them, and partly because they deserved to stay buried on a local drive.
 - **v4.0 (First Public Release)**: Rebuilt from the ground up with an interactive step-by-step builder, OS-aware command translation, a dry-run simulator, and actual error checking.
 
 ---
