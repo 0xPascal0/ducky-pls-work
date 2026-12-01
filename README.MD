@@ -32,9 +32,3 @@ Writing raw DuckyScript blindfolded usually ends with a missing `DELAY` after `G
 
 ```bash
 python3 ducky_tool.py
-
-
-Type `help` ( or `help email`, `help settings`, `help browser`, `help shell`, `help keys`, `help system` ) inside the builder to explore all commands, or chain multiple steps on one line separated by ;.
-Notice
-
-Intended strictly for authorized testing, personal workflow automation, and educational diagnostics on systems you own or have explicit permission to use.
